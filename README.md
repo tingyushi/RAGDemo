@@ -1,2 +1,2 @@
-# RAGDemo
-A simple demo about RAG
+# RAG Demo
+A simple demo about naive RAG and query expansion
